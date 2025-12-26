@@ -1,0 +1,19 @@
+
+
+.text{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.titulo-text{
+    width: 448px;
+    font-size: 23px;
+
+}
+
+.paragrafo-text{
+    font-size: 20px;
+    width: 655px;
+}
+.azul{
+    color: #0C70F2;
+}

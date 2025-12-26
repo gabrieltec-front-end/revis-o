@@ -1,0 +1,29 @@
+
+
+.banner{
+   
+    height: 356px;
+    background-size: cover;
+   
+    margin-bottom: 100px;
+    margin-top: 50px;
+    
+   
+   
+  
+   
+}
+
+.titulo{
+   
+    background-color: white;
+    width: 450px;
+    height: 145px;
+    border-radius: 37px 37px 0 0;
+    margin-top: 212px;
+    font-size: 50px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}

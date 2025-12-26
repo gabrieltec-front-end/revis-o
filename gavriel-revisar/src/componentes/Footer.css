@@ -1,0 +1,69 @@
+
+
+
+.esquerda{
+    width: 393px;
+   
+}
+.esquerda  p{
+    font-size: 22px;
+    color: #4D5053;
+}
+
+.midias ul{
+    margin: 0;
+    padding: 0;
+    
+}
+.midias ul li {
+    list-style: none;
+    margin-right: 55px;
+  
+}
+
+.meio{
+width: 120px;
+}
+
+.meio ul{
+    margin: 0;
+    padding: 0;
+}
+.meio ul li{
+    list-style: none;
+    margin-bottom:27px;
+}
+.meio ul li a{
+    text-decoration: none;
+    color: #4D5053;
+    font-size: 20px;
+    font-weight: 400;
+   
+}
+
+
+.direita {
+    width: 258px;
+    margin-left: 80px;
+}
+.direita p{
+    margin-bottom: 7px;
+    font-size: 22px;
+     color: #4D5053;
+}
+
+.push{
+    margin-top: 40px;
+}
+.languages{
+   
+    width: 10%;
+}
+
+.languages img{
+    width: 30%;
+}
+
+.brasil:hover,.usa:hover{
+    cursor: pointer;
+}
